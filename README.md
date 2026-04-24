@@ -1,9 +1,6 @@
-# 🧠 Early Disease Prediction (Streamlit)
-
+#  Early Disease Prediction (Streamlit)
+![Uploading Screenshot 2026-04-24 211237.png…]()
 Predicts diabetes risk from basic health parameters using ML.
-
-## 🚀 Live App
-(You’ll add this after deployment)
 
 ## 🧰 Tech
 Python, Pandas, NumPy, Scikit-learn, Streamlit

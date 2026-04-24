@@ -1,5 +1,6 @@
 #  Early Disease Prediction (Streamlit)
-![Uploading Screenshot 2026-04-24 211237.png…]()
+<img width="540" height="250" alt="Screenshot 2026-04-24 211237" src="https://github.com/user-attachments/assets/b749f46c-0c30-4e75-ace6-8313a07e5ba0" />
+
 Predicts diabetes risk from basic health parameters using ML.
 
 ## 🧰 Tech
